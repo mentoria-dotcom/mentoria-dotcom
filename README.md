@@ -20,18 +20,29 @@ La web se construye con tus datos reales. La ves publicada. Solo pagas si te con
 | Pintor | Madrid | [pinturas-franda.vercel.app](https://pinturas-franda.vercel.app) |
 | Mudanzas | Madrid | [mudanzas-10.vercel.app](https://mudanzas-10.vercel.app) |
 
-👉 [Catálogo completo de demos](https://mentoria-dotcom.github.io/webs-negocios-locales-espana/)
+👉 [Ver las 48 demos por sector →](https://landing-five-dusky-44.vercel.app/portafolio)
+
+## Herramientas gratuitas para negocios locales
+
+| Herramienta | Para qué sirve |
+|-------------|----------------|
+| [Diagnóstico SEO](https://landing-five-dusky-44.vercel.app) | Detecta en 30 segundos errores técnicos: HTTPS, velocidad, schema, metaetiquetas |
+| [Mi web vs competidor](https://landing-five-dusky-44.vercel.app/comparar-velocidad) | Compara velocidad de carga con datos reales de Google PageSpeed |
+| [Calculadora de clientes perdidos](https://landing-five-dusky-44.vercel.app/calculadora) | Cuántos clientes van a la competencia por no tener web |
+| [Generador Schema Markup](https://landing-five-dusky-44.vercel.app/schema-generator) | Código JSON-LD para que Google entienda tu negocio |
+| [¿Cuánto cuesta una web?](https://landing-five-dusky-44.vercel.app/cuanto-cuesta-una-web) | Comparativa honesta: DIY vs freelance vs agencia |
+
+## Repositorios
+
+- **[seo-local-espana](https://github.com/mentoria-dotcom/seo-local-espana)** — Lista curada de herramientas y recursos SEO para negocios locales en España
+- **[webs-negocios-locales-espana](https://github.com/mentoria-dotcom/webs-negocios-locales-espana)** — Demos y guías de webs para negocios locales
 
 ## Contacto
 
-- **WhatsApp:** [601 702 662](https://wa.me/34601702662)
+- **WhatsApp:** [601 702 662](https://wa.me/34601702662?text=Hola%2C%20vi%20el%20perfil%20de%20GitHub%20y%20me%20interesa%20una%20web%20para%20mi%20negocio)
 - **Email:** hola.auditoria@gmail.com
-- **Web:** [gallardo-henna.vercel.app](https://gallardo-henna.vercel.app)
-
-## Herramienta gratuita — Auditoría SEO
-
-¿Tu web actual no aparece en Google? [AuditorIA](https://landing-five-dusky-44.vercel.app) analiza los problemas técnicos en 15 segundos, sin registro.
+- **Portafolio:** [landing-five-dusky-44.vercel.app/portafolio](https://landing-five-dusky-44.vercel.app/portafolio)
 
 ---
 
-*Demos preparadas para negocios reales en Madrid, Barcelona, Sevilla, Valencia, Bilbao, Zaragoza, Málaga, Huesca.*
+*Especialistas en webs para negocios locales en España · Madrid · Barcelona · Valencia · Sevilla · Bilbao · Zaragoza*
